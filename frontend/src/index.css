@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* Base styles for body and typography */
+body {
+  @apply bg-gray-900 text-gray-100 font-sans leading-relaxed; /* Slightly lighter dark background */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply text-white font-bold;
+}
+
+/* Base styles for inputs, textareas, and selects */
+input,
+textarea,
+select {
+  @apply w-full p-3 mb-4 rounded-md border border-gray-700 bg-gray-800 text-gray-100 placeholder-gray-500
+         focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all duration-200 ease-in-out; /* Simpler rounded corners, no initial shadow */
+}
+
+/* Base styles for buttons */
+button {
+  @apply px-5 py-2.5 rounded-md font-semibold text-base transition-all duration-200 ease-in-out; /* Simpler rounded corners, slightly less padding */
+}
+
+/* Basic link styling */
+a {
+  @apply text-indigo-400 hover:text-indigo-300 transition-colors duration-200;
+}
+
+/* Utility classes for layout/containers */
+.container {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8; /* Slightly narrower max-width, balanced padding */
+}
+
+.card {
+  @apply bg-gray-800 shadow-lg rounded-lg p-6 sm:p-7 mb-6 border border-gray-700; /* Softer shadow, slightly less padding, rounded-lg */
+}
+
+.form-group label {
+  @apply block text-gray-300 text-sm font-medium mb-2; /* Font medium for labels */
+}
+
+.alert {
+  @apply p-3 mb-4 rounded-md font-medium text-sm; /* Slightly less padding, rounded-md */
+}
+
+.alert-success {
+  @apply bg-green-800/20  text-green-300 border border-green-600; /* Softer green */
+}
+
+.alert-danger {
+  @apply bg-red-800/20 text-red-300 border border-red-600; /* Softer red */
+}
+
+/* Custom button styles */
+.btn-primary {
+  @apply bg-indigo-600 hover:bg-indigo-700 text-white; /* Stronger primary color */
+}
+
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white;
+}
+
+.btn-success {
+  @apply bg-green-600 hover:bg-green-700 text-white;
+}
+
+.btn-secondary-outline {
+  @apply border border-gray-600 text-gray-300 hover:bg-gray-700 hover:border-gray-500;
+}
+
+/* Specific adjustments for smaller screens, if needed */
+@media (max-width: 768px) {
+  .flex-col-mobile {
+    @apply flex-col;
+  }
+}
